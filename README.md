@@ -7,7 +7,7 @@ My GitHub showcases projects ranging from AI-powered applications and object det
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mouzainoufel" alt="mouzainoufel" /></a> </p>
 
-How to reach me **mazmouz2002@gmail.com**
+How to reach me **wiklobuuuf@gmail.com**
 
 </p>
 
